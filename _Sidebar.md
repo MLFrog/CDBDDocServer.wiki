@@ -10,4 +10,4 @@
 * [REST API 설계](https://github.com/MLFrog/CDBDDocServer/wiki/REST-API-%EC%84%A4%EA%B3%84)
 
 ### 시퀀스 다이어그램
-* [시퀀스 다이어그램]
+* [시퀀스 다이어그램](https://github.com/MLFrog/CDBDDocServer/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
