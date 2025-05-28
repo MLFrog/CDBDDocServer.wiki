@@ -1,2 +1,8 @@
+### ADR 문서(https://github.com/MLFrog/CDBDDocServer/wiki/%ED%8C%8C%EC%9D%BC-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC)
+
 ### 도메인 정의서 
-* [Document 1](https://github.com/MLFrog/CDBDDocServer/wiki/REST-API-%EC%84%A4%EA%B3%84)
+* [문서(Document)](https://github.com/MLFrog/CDBDDocServer/wiki/%EB%AC%B8%EC%84%9C(Document)-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%95%EC%9D%98%EC%84%9C)
+* [파일(File)](https://github.com/MLFrog/CDBDDocServer/wiki/%ED%8C%8C%EC%9D%BC(File)-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%95%EC%9D%98%EC%84%9C)
+* [파일버전(FileVersion)](https://github.com/MLFrog/CDBDDocServer/wiki/%ED%8C%8C%EC%9D%BC-%EB%B2%84%EC%A0%84(FIleVersion)-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%95%EC%9D%98%EC%84%9C)
+
+### REST API 설계(https://github.com/MLFrog/CDBDDocServer/wiki/REST-API-%EC%84%A4%EA%B3%84)
